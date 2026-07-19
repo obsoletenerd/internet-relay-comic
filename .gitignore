@@ -1,0 +1,9 @@
+*.o
+src/comicengine
+src/IRComic
+src/strip.png
+src/strip.png.pdf
+src/Internet Relay Comic.app/
+out/
+__pycache__/
+.DS_Store
