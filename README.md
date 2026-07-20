@@ -7,9 +7,9 @@ which Microsoft open-sourced under MIT in July 2026.
 It is a real, daily-usable IRC client with TLS, SASL, auto-reconnect, multiple
 channels, image embeds... that happens to draw everything as comics.
 
-![Internet Relay Comic - Welcome Screen](meta/internet-relay-comic-welcome.png)
+![Internet Relay Comic - Welcome Screen](https://codeberg.org/obsoletenerd/internet-relay-comic/raw/branch/main/meta/internet-relay-chat-welcome.png)
 
-![Internet Relay Comic - Settings](meta/internet-relay-comic-settings.png)
+![Internet Relay Comic - Settings](https://codeberg.org/obsoletenerd/internet-relay-comic/raw/branch/main/meta/internet-relay-chat-settings.png)
 
 ## What it does
 
